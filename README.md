@@ -1,2 +1,2 @@
-# Ola Mundo
-Meu Primeiro responsorio
+# Olá, Mundo
+Meu Primeiro respósitorio do curso GitHub
